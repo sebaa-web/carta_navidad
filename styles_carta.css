@@ -1,0 +1,20 @@
+body {
+    background-color: rgb(145, 144, 182);
+    color: rgb(0, 0, 0);
+}
+
+#carta {
+    font-family: 'Courier New', Courier, monospace;
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 8px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+#deseos {
+    text-align: left;
+    margin: 0 auto;
+    display: inline-block;
+}
